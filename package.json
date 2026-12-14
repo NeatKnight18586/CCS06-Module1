@@ -1,0 +1,22 @@
+{
+  "name": "student-profile",
+  "version": "1.0.0",
+  "description": "A beginner CCS06 student profile exercise using HTML, CSS, JavaScript, and TypeScript.",
+  "main": "app.js",
+  "scripts": {
+    "build": "tsc --noEmit"
+  },
+  "keywords": [
+    "CCS06",
+    "student-profile",
+    "html",
+    "css",
+    "javascript",
+    "typescript"
+  ],
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
